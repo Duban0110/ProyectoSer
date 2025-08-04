@@ -1,0 +1,360 @@
+/* ---------- Variables y base ---------- */
+:root {
+  --bg-gradient: radial-gradient(circle at 20% 30%, #1f2937 0%, #0f172a 60%);
+  --text: #e2e8f0;
+  --accent: #60a5fa;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-gradient) fixed;
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+body.display { background:#111; color:#fff; }
+body.control { background:#fafafa; }
+
+#wrap { text-align:center; max-width:900px; margin:auto; }
+#pregunta { font-size:2rem; margin:1rem 0; }
+#opciones button { display:block; margin:0.5rem auto; padding:0.6rem 1.2rem; font-size:1rem; }
+#puntajes { margin-top:1.2rem; display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; }
+
+/* ---------- Glass container ---------- */
+.container {
+  width: min(100%, 540px);
+  padding: 2rem clamp(1rem, 4vw, 2.5rem);
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* efecto glassmorphism reutilizable */
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- Tipografía ---------- */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+h2 {
+  margin: 2rem 0 1rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* ---------- Selectores y botones ---------- */
+.grupo-select {
+  margin-bottom: 1.5rem;
+}
+
+select {
+  padding: 0.45rem 0.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text);
+  font-size: 1rem;
+  backdrop-filter: blur(10px);
+}
+
+select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+button {
+  cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  margin: 0.4rem auto;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--accent);
+  border: none;
+  border-radius: 14px;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(96, 165, 250, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* ---------- Pregunta y opciones ---------- */
+.pregunta {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.opciones button {
+  width: 100%;
+}
+
+/* ---------- Puntajes por grupo ---------- */
+.grupos {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.grupo-card {
+  width: 120px;
+  padding: 0.9rem;
+  border-radius: 16px;
+  text-align: center;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(12px);
+}
+
+.puntos {
+  margin-top: 0.4rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* ---------- Botón reiniciar ---------- */
+.boton-reset {
+  background: #f87171;               /* rojo suave */
+}
+
+.boton-reset:hover {
+  box-shadow: 0 6px 20px rgba(248, 113, 113, 0.45);
+}
+
+.config-field {
+  margin: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text);
+  font-size: 1rem;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+input[type="number"]:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.config-field input[type="text"] {
+  width: 100%;
+  margin: 0.3rem 0;
+  padding: 0.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text);
+}
+
+.finalista-card {
+  background: rgba(34, 197, 94, 0.15);          /* verde suave */
+  border-color: rgba(34, 197, 94, 0.5);
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.4);
+}
+
+/* ---------- Confeti ---------- */
+#confettiCanvas{
+  position:fixed;
+  inset:0;
+  width:100vw;
+  height:100vh;
+  pointer-events:none;
+  z-index:9999;
+}
+
+
+#campeon {
+  margin-top: 2rem;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: gold;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+/* ---------- Toasts ---------- */
+#toast-wrapper{
+  position:fixed;
+  top:1.2rem;        /* esquina superior-derecha */
+  right:1.2rem;
+  display:flex;
+  flex-direction:column;
+  gap:0.6rem;
+  z-index:10001;
+}
+
+.toast{
+  min-width:220px;
+  padding:0.75rem 1.1rem;
+  border-radius:10px;
+  color:#fff;
+  font-weight:500;
+  backdrop-filter:blur(10px) saturate(140%);
+  box-shadow:0 4px 14px rgba(0,0,0,0.25);
+  animation:fadeIn 0.35s ease,fadeOut 0.4s ease 3.6s forwards;
+}
+
+.toast.success{background:linear-gradient(135deg,#22c55e,#16a34a);}
+.toast.error  {background:linear-gradient(135deg,#ef4444,#dc2626);}
+.toast.info   {background:linear-gradient(135deg,#3b82f6,#2563eb);}
+
+@keyframes fadeIn {from{opacity:0;transform:translateY(-8px)} to{opacity:1;transform:translateY(0)}}
+@keyframes fadeOut{to{opacity:0;transform:translateY(-8px)}}
+
+/* ---------- Pantalla de espera para viewers ---------- */
+#waitingScreen {
+  position: fixed;
+  inset: 0;
+  backdrop-filter: blur(18px) brightness(0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  transition: opacity 0.4s ease;
+}
+
+/* Ocultar cuando tiene la clase .hidden */
+#waitingScreen.hidden {
+  opacity: 0;
+  pointer-events: none;
+  display: none;
+}
+
+#waitingScreen .msg {
+  text-align: center;
+  padding: 2rem 3rem;
+  border-radius: 18px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #e2e8f0;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+}
+
+#waitingScreen h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.8rem;
+  color: #60a5fa;
+}
+
+#waitingScreen .hint {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* ---------- Logo en la pantalla de espera ---------- */
+.logo{
+  width:clamp(90px, 22vw, 140px);  /* 22 % del viewport hasta 140 px máx. */
+  height:auto;
+}
+
+/* ---------- Logo en pantalla de espera ---------- */
+.wait-logo{
+  width:clamp(120px, 32vw, 180px); /* un poco más grande en la “splash” */
+  height:auto;
+}
+
+/* ---------- Barra fija de crédito (glassmorphism) ---------- */
+#creditBar{
+  position:fixed;
+  bottom:1.2rem;
+  right:1.2rem;
+  padding:0.6rem 1.2rem;
+  font-size:0.9rem;
+  font-weight:600;
+  border-radius:16px;
+
+  /* efecto glass */
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.18);
+  backdrop-filter:blur(14px) saturate(160%);
+  -webkit-backdrop-filter:blur(14px) saturate(160%);
+
+  color:#e2e8f0;
+  box-shadow:0 8px 24px rgba(0,0,0,0.35);
+  z-index:10002;
+}
+
+/* ---------- Botones de grupo ---------- */
+.grupo-buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0.6rem;
+  justify-content:center;
+  margin-bottom:1.3rem;
+}
+
+.grupo-btn{
+  padding:0.5rem 1.1rem;
+  border-radius:14px;
+  font-weight:600;
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.18);
+  backdrop-filter:blur(14px) saturate(160%);
+  color:#e2e8f0;
+  cursor:pointer;
+  transition:background 0.15s, transform 0.15s;
+}
+
+.grupo-btn:hover{ transform:translateY(-2px); }
+
+.grupo-btn.selected{
+  background:#60a5fa;
+  border-color:#60a5fa;
+}
+
+/* Botoncito −1 en la tarjeta */
+.grupo-card{
+  position:relative;
+}
+.grupo-card .restar{
+  position:absolute;
+  top:6px; right:6px;
+  padding:0.15rem 0.55rem;
+  border-radius:50%;
+  font-weight:700;
+  background:#ef4444;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+  font-size:0.9rem;
+  line-height:1;
+  transition:transform 0.15s;
+}
+.grupo-card .restar:hover{ transform:scale(1.12); }

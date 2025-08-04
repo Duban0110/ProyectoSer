@@ -1,0 +1,57 @@
+{
+  "DEBERES": [
+    {
+      "pregunta": "¿Cuál es una forma correcta de contribuir al ambiente hospitalario?",
+      "opciones": ["Ensuciar las instalaciones", "Ignorar el reglamento interno", "Mantener el orden y el aseo", "Fumar en zonas prohibidas"],
+      "respuesta": "Mantener el orden y el aseo"
+    },
+    {
+      "pregunta": "Un paciente demuestra buena fe cuando:",
+      "opciones": [" Rompe las normas porque está enfermo", "Actúa con honestidad y sigue las reglas", "Se niega a colaborar con el personal", " Oculta información sobre su estado"],
+      "respuesta": "Actúa con honestidad y sigue las reglas"
+    },
+    {
+      "pregunta": "¿Qué debe hacer un paciente al llegar a la institución?",
+      "opciones": ["Guardar silencio sin decir nada", "Esperar a que lo examinen sin hablar", "Exponer claramente su estado de salud", "Llamar a su familia antes que al médico"],
+      "respuesta": "Exponer claramente su estado de salud"
+    },
+    {
+      "pregunta": "¿Cuál es un deber del paciente respecto a su tratamiento médico?",
+      "opciones": ["Inventar síntomas", "Seguir las recomendaciones médicas", "Cambiar el medicamento por uno casero", "Interrumpir el tratamiento por su cuenta"],
+      "respuesta": "Seguir las recomendaciones médicas"
+    },
+    {
+      "pregunta": "¿Qué actitud es incorrecta al solicitar un servicio?",
+      "opciones": ["Decir la verdad sobre su estado", "Pedir ayuda con respeto", "Dar información engañosa", "Explicar sus síntomas claramente"],
+      "respuesta": "Dar información engañosa"
+    }
+  ],
+
+  "DERECHOS": [
+    {
+      "pregunta": "Todo paciente tiene derecho a:",
+      "opciones": ["Desconocer los procesos administrativos", "Que no le den explicaciones", "Conocer los trámites administrativos", "Que lo atienda cualquier persona"],
+      "respuesta": "Conocer los trámites administrativos"
+    },
+    {
+      "pregunta": "Es un derecho del paciente:",
+      "opciones": ["No ser informado de su atención", "Ser informado sobre todo lo relacionado con su atención", "No hacer preguntas al médico", "Pedir atención sin saber el motivo"],
+      "respuesta": "Ser informado sobre todo lo relacionado con su atención"
+    },
+    {
+      "pregunta": "Un paciente debe recibir atención que respete:",
+      "opciones": ["Solo sus necesidades físicas", "Solamente sus creencias religiosas", "Su dignidad y valores personales", "Lo que diga su familia"],
+      "respuesta": "Su dignidad y valores personales"
+    },
+    {
+      "pregunta": "El derecho a la privacidad incluye:",
+      "opciones": ["Permitir que todos vean su historia médica", "No tener acceso a su información", "Que su historia clínica sea veraz y confidencial", "Publicar su historial en redes sociales"],
+      "respuesta": "Que su historia clínica sea veraz y confidencial"
+    },
+    {
+      "pregunta": "¿Cómo debe ser el trato del personal de salud?",
+      "opciones": ["Indiferente", "Mecánico y distante", "Amable, cortés y humano", "Rudo pero rápido"],
+      "respuesta": "Amable, cortés y humano"
+    }
+  ]
+}

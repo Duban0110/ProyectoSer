@@ -1,0 +1,57 @@
+{
+  "DEBERES": [
+    {
+      "pregunta": "Para recibir una atención adecuada, el paciente debe:",
+      "opciones": ["Guardarse la información por privacidad", "Hablar solo si se lo piden", "Expresar claramente la información requerida", "Enviar a otra persona en su lugar"],
+      "respuesta": "Expresar claramente la información requerida"
+    },
+    {
+      "pregunta": "Un paciente que observa una falta grave en la clínica debe:",
+      "opciones": ["Ignorarla", "Informarla a la institución", " Publicarla en redes sociales", "Discutir con otros usuarios"],
+      "respuesta": "Informarla a la institución"
+    },
+    {
+      "pregunta": "¿Qué actitud demuestra responsabilidad con el personal de salud?",
+      "opciones": [" Faltar a las citas", "Desobedecer instrucciones", "Cumplir citas y requerimientos", "Llegar tarde a propósito"],
+      "respuesta": "Cumplir citas y requerimientos"
+    },
+    {
+      "pregunta": "El respeto al personal de salud implica:",
+      "opciones": [" Criticar su forma de vestir", "Hablar con groserías", "Respetar a todos los trabajadores y usuarios", "Ignorar las indicaciones médicas"],
+      "respuesta": "Respetar a todos los trabajadores y usuarios"
+    },
+    {
+      "pregunta": "Un trato digno y amable significa que el paciente debe:",
+      "opciones": [" Tratar con superioridad al personal", "Gritar si no le entienden", " Ser amable y cortés", "Exigir siempre con rudeza"],
+      "respuesta": "Ser amable y cortés"
+    }
+  ],
+
+  "DERECHOS": [
+    {
+      "pregunta": "El paciente tiene derecho a conocer:",
+      "opciones": ["Solo su diagnóstico", "Toda la información sobre su enfermedad y tratamiento", "Solo lo que el médico quiera decir", "Lo que opinen otros pacientes"],
+      "respuesta": "Toda la información sobre su enfermedad y tratamiento"
+    },
+    {
+      "pregunta": "El paciente debe ser atendido por:",
+      "opciones": ["Cualquier persona que esté libre", " El primero que lo vea", "Personal capacitado", " Alguien sin experiencia"],
+      "respuesta": "Personal capacitado"
+    },
+    {
+      "pregunta": "Al recetar un medicamento, el profesional debe:",
+      "opciones": ["No explicar nada", "Solo entregarlo", "Prescribirlo y explicar la vía de administración", "Entregarlo sin etiquetado"],
+      "respuesta": "Prescribirlo y explicar la vía de administración"
+    },
+    {
+      "pregunta": "El paciente puede:",
+      "opciones": ["Rechazar procedimientos sin decir nada", "Aceptar o rechazar procedimientos dejando constancia escrita", "Irse sin avisar", "Cambiar el tratamiento sin consultar"],
+      "respuesta": "Aceptar o rechazar procedimientos dejando constancia escrita"
+    },
+    {
+      "pregunta": "¿Qué garantiza la atención médica adecuada?",
+      "opciones": ["Que el paciente reciba lo que esté de moda", "Que se atiendan sus necesidades reales", "Que lo atiendan cuando sobre tiempo","Que solo reciba lo básico"],
+      "respuesta": " Que se atiendan sus necesidades reales"
+    }
+  ]
+}

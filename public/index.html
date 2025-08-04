@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trivia Dev Grupal</title>
+
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ░░░ Pantalla de espera (solo visible con ?viewer) ░░░ -->
+  <div id="waitingScreen" class="hidden">
+    <div class="msg">
+      <img src="../assets/logo.png" alt="Trivia Dev" class="logo wait-logo">
+      <h1>🎤 Trivia Dev</h1>
+      <p>Esperando a que el presentador inicie el juego…</p>
+      <p class="hint">PREPÁRATE PARA JUGAR…</p>
+    </div>
+  </div>
+
+  <!-- ░░░ Configuración inicial ░░░ -->
+  <div class="container glass" id="configContainer">
+    <div class="card-header">
+      <img src="./assets/logo.png" alt="Trivia Dev" class="logo">
+    </div>
+
+    <h1>Configuración de la trivia</h1>
+
+    <div class="config-field">
+      <label for="numGrupos">¿Cuántos grupos participarán? (1 a 20)</label>
+      <input type="number" id="numGrupos" min="1" max="20" value="5">
+    </div>
+
+    <div id="nombresGruposContainer"></div>
+
+    <button onclick="mostrarCamposNombres()">Aceptar cantidad</button>
+    <button onclick="configurarGrupos()">Iniciar juego</button>
+  </div>
+
+  <!-- ░░░ Juego ░░░ -->
+  <div class="container glass" id="gameContainer" style="display:none">
+    <div class="card-header">
+      <img src="./assets/logo.png" alt="Trivia Dev" class="logo">
+    </div>
+
+    <h1>Trivia Dev&nbsp;·&nbsp;Grupos</h1>
+
+    <div class="grupo-select">
+      <p>Selecciona tu grupo:</p>
+      <div id="grupoButtons" class="grupo-buttons"></div>
+    </div>
+
+
+    <div class="pregunta" id="pregunta">Cargando pregunta…</div>
+
+    <div class="opciones" id="opciones"></div>
+
+    <button class="boton-siguiente" onclick="siguientePregunta()">Siguiente pregunta</button>
+    <button class="boton-reset"  onclick="reiniciarPuntajes()">Reiniciar puntajes</button>
+
+    <h2>Puntajes</h2>
+    <div class="grupos" id="grupos"></div>
+
+    <h2>Finalistas</h2>
+    <div class="grupos" id="finalistas"></div>
+
+    <h2 id="campeon" style="display:none">🏆 Ganador: <span id="campeonNombre"></span></h2>
+  </div>
+
+  <!-- ░░░ Toasts y confeti ░░░ -->
+  <div id="toast-wrapper"></div>
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- ░░░ Barra fija de crédito ░░░ -->
+  <footer id="creditBar">Juego creado por Agente D</footer>
+
+  <!-- ░░░ Scripts ░░░ -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
